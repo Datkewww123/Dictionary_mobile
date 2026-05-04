@@ -1,0 +1,102 @@
+apple|A fruit
+banana|A yellow fruit
+computer|An electronic device
+dog|A loyal animal
+cat|A small animal
+application|A software program
+apply|To make a request
+keyboard|Input device
+mouse|Pointing device
+screen|Display device
+book|A set of pages
+dictionary|A book of meanings
+developer|A person who writes code
+database|A structured data storage
+network|A system of connections
+user|A person using a system
+file|A collection of data
+folder|A container for files
+system|A set of components
+program|A set of instructions
+code|Instructions for computer
+software|Programs on a computer
+hardware|Physical components
+internet|Global network system
+server|A system that provides services
+client|A system that requests services
+data|Information processed by system
+information|Processed data
+security|Protection of system
+login|Access authentication
+password|Secret access key
+account|User identity
+email|Electronic mail
+message|Communication text
+chat|Real-time messaging
+website|Collection of web pages
+browser|Software to access web
+google|Search engine
+search|Find information
+result|Output of query
+input|Data entered
+output|Data produced
+process|Execution steps
+algorithm|Step-by-step solution
+function|Reusable code block
+variable|Storage for data
+value|Stored data
+loop|Repeated execution
+condition|Decision logic
+true|Logical value
+false|Logical value
+array|Collection of elements
+list|Ordered collection
+object|Data structure
+class|Blueprint for object
+method|Function in class
+android|Mobile OS
+app|Application
+mobile|Portable device
+device|Hardware unit
+battery|Power source
+camera|Image capture device
+audio|Sound data
+video|Visual data
+media|Content type
+download|Receive data
+upload|Send data
+connect|Establish link
+disconnect|Terminate link
+update|Modify system
+install|Add software
+delete|Remove data
+save|Store data
+load|Retrieve data
+open|Access file
+close|Terminate file
+edit|Modify content
+view|Display content
+print|Output to paper
+copy|Duplicate data
+paste|Insert data
+cut|Remove and store
+undo|Reverse action
+redo|Repeat action
+error|System problem
+bug|Code error
+fix|Resolve issue
+test|Check functionality
+debug|Find errors
+run|Execute program
+build|Compile project
+deploy|Release system
+cloud|Online storage
+api|Interface for systems
+json|Data format
+xml|Markup format
+sql|Database query language
+table|Database structure
+row|Record in table
+column|Field in table
+query|Data request
+index|Search optimization
